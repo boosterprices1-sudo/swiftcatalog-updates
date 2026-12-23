@@ -1,0 +1,6 @@
+{
+  "version": "1.6.0",
+  "date": "2026-12-23",
+  "notes": "Un bouton Mise a jour dans Outils : le module va chercher et installe lui-meme la derniere version, apres avoir mis l'ancienne de cote.",
+  "zip": "https://raw.githubusercontent.com/boosterprices1-sudo/swiftcatalog-updates/main/dist/swiftcatalog-1.6.0.zip"
+}
